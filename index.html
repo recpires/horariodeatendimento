@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Horário de Atendimento do Colégio Adventista de Santo André">
+    <title>Horário de Atendimento | Colégio Adventista Santo André</title>
+    
+    <link rel="icon" type="image/png" href="image_2.png">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <img src="image_1.png" alt="Logo Colégio Adventista Santo André" class="header-logo">
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="info-card">
+                
+                <div class="visual-side">
+                    <div class="status-indicator" id="status-box">
+                        <i class="fa-solid fa-clock"></i>
+                        <span id="status-text">Verificando...</span>
+                    </div>
+                    <div class="illustration-container">
+                        <i class="fa-solid fa-headset support-icon"></i>
+                        <div class="help-bubble">
+                            <i class="fa-solid fa-question"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-side">
+                    <h1 class="page-title">Horário de Atendimento</h1>
+                    <p class="subtitle">Santo André - <span id="current-date"></span></p>
+
+                    <div class="schedules-container">
+                        <div class="schedule-block" id="schedule-mon-thu">
+                            <div class="schedule-icon">
+                                <i class="fa-regular fa-calendar-days"></i>
+                            </div>
+                            <div class="schedule-details">
+                                <h2>Segunda a quinta-feira</h2>
+                                <p>das 7h às 18h</p>
+                            </div>
+                        </div>
+
+                        <div class="schedule-block" id="schedule-fri">
+                            <div class="schedule-icon">
+                                <i class="fa-regular fa-calendar-check"></i>
+                            </div>
+                            <div class="schedule-details">
+                                <h2>Sexta-feira</h2>
+                                <p>das 7h às 17h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <div class="contact-section">
+                        <a href="mailto:contato.santoandre@adm.educadventista.org" class="contact-item email-link">
+                            <i class="fa-solid fa-envelope"></i>
+                            contato.santoandre@adm.educadventista.org
+                        </a>
+                        <a href="https://wa.me/551144685800" target="_blank" class="contact-item phone-link">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            Tel: 11 4468-5800
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
